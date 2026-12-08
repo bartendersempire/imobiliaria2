@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head> 
+    <link rel="stylesheet" href="/xampp/htdocs/meu_projeto/clickespacos/css/criar.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criando sua conta</title>
+</head>
+
+<body>
+    <div class="tat">
+        <p>Criando sua Conta!</p>
+    </div>
+
+    <div>
+        <form action="/xampp/htdocs/meu_projeto/clickespacos/php/enviar_email.php" method="POST" onsubmit="return validarSenha()"> 
+            
+            <input type="email" name="email" id="teste" class="email" placeholder="Insira seu email" required>
+
+            <input type="text" name="nome" id="nome" class="nome" placeholder="Insira seu nome" required>
+
+            <input type="password" name="senha" id="senha" class="senha" placeholder="Insira sua senha" required>
+                <span class="olho" onclick="toggleSenha()">👁️</span>
+
+
+
+<input type="password" name="confisenha" id="confisenha" class="confi" placeholder="Confirme sua senha" required>
+                <span class="olhos" onclick="toggleConfirma()">👁️</span>
+
+            <b><small id="msgSenha" class="msg"></small></b>
+
+            <button id="botaoCriar" name="botaoCriar" type="submit" class="criar">
+                <b>Criar conta</b>
+            </button>
+
+            <p class="codigo">
+                Enviaremos um codigo de confirmação para o email inserido. 
+                <b><br>Atenção este codigo é necessário para prosseguir.</b>
+            </p>
+
+        </form>
+    </div>
+
+    <!-- IMPORTANTE: defer -->
+    <script src="/xampp/htdocs/meu_projeto/clickespacos/java/javalog.js" defer></script>
+
+</body>
+</html>
