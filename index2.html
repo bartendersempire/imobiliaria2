@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Bem vindo ao Click Espaços </title>
+        <link rel="stylesheet" type="text/css" href="/xampp/htdocs/meu_projeto/clickespacos/css/arteinicial.css">      
+    </head>
+    <body> 
+        <div id="blackScreen"></div>
+
+        <div class="box"> 
+            <img src="/xampp/htdocs/meu_projeto/clickespacos/css/logo.png" class="logo animar"> 
+            <div style="color: #eecb00;" class="bemvindo animar">    <b>       Bem vindo ao <br></b> </div>
+        <h1 class="titulo animar"> 
+           
+          
+            <b style="font-size: 60px; right: 55%;" class="animar"> 
+                Clickespaços
+
+            </b>
+        </h1>
+       
+        <p class="paragrafo animar">
+            Com apenas alguns clicks voce pode encontrar <br>
+            os melhores imóveis & lotes para compras ou alugueis.<br> 
+            Venha publicar o seu imóvel também!!
+        </p></div>
+                                                                        <!-- caixa cinza do login-->
+                                                                        
+        <div class="log animar">
+           
+                                                                            <!-- botão entrar do login-->
+          
+           
+                
+                <a href="criarconta.html">
+                    <button type="button" class="criar animar">
+                        Criar conta
+                    </button>
+                </a>
+            <p class="faça animar">
+                <b>
+                    Faça seu login<br>
+                </b>
+                <b style="font-size: 20px;">
+                    Ou crie sua conta
+                </b>
+            </p>
+                                                                    <!-- ENTRAR do login CSS -->
+        </div>
+       
+        <div>
+            <form action="/xampp/htdocs/meu_projeto/clickespacos/php/login.php" method="POST" id="loginform" >
+                <input type="email" name="email" id="email"class="email animar" placeholder="Insira seu email">
+               
+                
+             <input type="password" name="senha" id="senha" class="senha animar" placeholder="Insira sua senha">
+
+                <p class="esqueceu animar">Esqueceu sua senha? <a href="recuperarcnt.html" style="color: blue;"><b>Clique aqui</b></a> </p>
+                                                                   <!---botão criar conta-->
+               <button id="botaoentrar" type="submit" class="entrar animar" disabled>
+                        Entrar
+                </button>
+            </form>
+        </div> 
+        
+        <B><div id="toast"></div></B>
+                <script src="/xampp/htdocs/meu_projeto/clickespacos/java/logjavateste.js">
+                </script>
+                
+
+    </body>
+</html>
